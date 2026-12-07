@@ -1,3 +1,11 @@
+> [!CAUTION]
+>
+> ## This repository is no longer maintained
+>
+> The Litecoin Foundation has taken over the development of Electrum-LTC.
+>
+> https://github.com/litecoin-foundation/electrum-ltc
+
 # Electrum-LTC - Lightweight Litecoin client
 
 ```
